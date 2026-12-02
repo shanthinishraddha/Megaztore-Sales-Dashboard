@@ -23,3 +23,7 @@ The project uses three CSV files:
 * **Sales Performance Matrix**: Hierarchical table drilling down across time and category alongside actuals and targets.
 * **Geographic Sales Analysis by Location**: Map visual showing order and sales activity across Indian cities and states.
 * **Monthly Sales Trend**: Line chart tracking monthly sales performance over time.
+Project Objective
+The main objective is to understand sales performance, identify profitable categories, monitor sales targets, and analyze geographical sales distribution.
+Conclusion
+The Power BI dashboard helps users understand business performance through interactive visualizations and DAX calculations. It supports better decision-making by presenting important sales insights in one place.
